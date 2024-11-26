@@ -1,0 +1,5 @@
+Teatime is a static web application, which means that it can easily be deployed to most free static site hosting services, including Cloudflare Pages, GitHub Pages, Netlify etc. If you can serve static files - you are good to go.
+
+Generating the Teatime frontend files is usually as simple as running `npm install` and then `npx nuxt build`, but it might change a little depending on where you're hosting it.
+
+Once your site is deployed, you can have it listed in the Teatime instances list by creating a new public repository with one README file, and then [editing the repository settings](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/classifying-your-repository-with-topics) to set the URL to your website, and the topics to `teamtime-instance`.
